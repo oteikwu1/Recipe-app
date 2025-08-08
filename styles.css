@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --white: hsl(0, 0%, 100%);
+    --background-color: hsl(30, 54%, 90%);
+    --stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%)
+    --main-outfit: 'outfit', sans-serif;
+    --main-young-serif: 'Young Serif', sans-serif;
+    
+}
+
+html, body{
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--background-color);
+    height: 100vh;
+    
+} 
+
+.recipe-main-container{
+   width: 1440px;
+   width: 50%;
+    padding: 2.5rem;
+    background-color: var(--white);
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+img{
+    width: 100%;
+    border-radius: 0.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.first-heading{
+    font-family: var(--main-young-serif);
+    font-size: 1.5rem;
+    color: var(--Stone-900);
+    margin-bottom: 0.5rem;
+}
+
+.recipe-time {
+    width: 100%;
+    margin: auto;
+    padding: 1.6rem;
+    border-radius: 0.8rem;
+    background-color: var(--stone-150);
+    color: var(--Stone-900);
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);
+}
+ 
+.recipe-ingredient {
+    padding: 1.5rem  0;
+    color: var(--Brown-800);
+    font-family: var(--main-young-serif);
+    font-size: 1.5rem;
+}
+
+p{
+    font-size: .9rem;
+    color: var(--Brown-800);
+    margin-bottom: 1.5rem;
+    font-family: var(--main-outfit);
+}
+
+h4{
+   padding: 0 0 .7rem 1rem;
+   font-size: 1.3rem;
+   color: var(--Stone-600);
+
+}
+
+.recipe-nutrition{
+    font-size: 1.5rem;
+    font-family: var(--main-young-serif);
+    padding: 1rem 0;
+    color: var(--Brown-800);
+}
+
+.recipe-time ul{
+    padding-left: 1.7rem;
+    line-height: 2;
+    font-size: 1rem;
+    font-family: var(--main-outfit);
+}
+
+.recipe-time ul li{
+    list-style-type: disc;
+    color: var(--Stone-600);
+}
+
+
+span{
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
+ul{
+    padding-left: 2rem;
+    line-height: 2;
+    font-size: 1rem;
+    font-family: var(--main-outfit);
+}
+
+ul li{
+    list-style-type: disc;
+    color: var(--Stone-600);
+    font-family: var(--main-outfit);
+
+}
+
+hr{
+    width: 100%;
+    margin-top: 1.8rem; 
+    color: var(--Stone-100);
+}
+
+.recipe-instructions{
+    padding: 1.5rem 0 0 0;
+    color: var(--Brown-800);
+    font-family: var(--main-young-serif);
+    font-size: 1.5rem;
+}
+
+ol{
+    padding-left: 2rem;
+    line-height: 1.5;
+    font-size: 1rem;
+    font-family: var(--main-outfit);   
+}
+
+
+ol li {
+    color: var(--Stone-600);
+    font-family: var(--main-outfit);
+    margin: 0.6rem 0 0.6rem 0;
+    padding-left: 0.5rem;
+}
+ 
+.recipe-nutrient{
+    font-weight: 700;
+   font-size:  .9rem;
+    color: var(--Brown-800);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+td {
+    border-bottom: 1px solid var(--Stone-150);
+     padding: 1.2rem; 
+     columns: var(--Stone-900);
+     font-size: 1rem;
+
+}
